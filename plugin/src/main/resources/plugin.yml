@@ -1,0 +1,23 @@
+
+name: DAVIN-ANTILAG
+version: 1.0.0
+main: com.davin.antilag.DavinAntiLag
+api-version: '1.21'
+author: Davin
+description: VINFX Server Performance Plugin
+
+commands:
+  vinfx:
+    description: Open VINFX optimization GUI
+    usage: /vinfx
+    permission: davinantilag.admin
+
+  davinlag:
+    description: DAVIN AntiLag commands
+    usage: /davinlag
+    permission: davinantilag.admin
+
+permissions:
+  davinantilag.admin:
+    default: op
+    
